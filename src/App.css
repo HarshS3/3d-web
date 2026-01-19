@@ -1,0 +1,13 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Canvas will fill the entire viewport */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
